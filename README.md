@@ -14,10 +14,15 @@ Using the Extension:
 ## Current Features / Status
 * Table of Contents
 * Definitions / Explanations for Merge & Bubble Sort, Hash Maps, Linked Lists, and BSTs
+* Basic graphics included!
 
 Upcoming:
-* Vector based graphics to aid in learning of technical concepts (was having issues with display, will be up by end of weekend)
+* auto shrink to half of window (currently opens fully, can be a bit jarring with the fullsize image, but wanted to allow scale so larger monitors could see the full size if desired)
 * Code examples
 * Search bar 
 * Linked concepts
 * Match tab: connect code in current view to concepts in book
+
+Potential Accessibility Features To Consider:
+* allow resizing of font or changing of fonts for visual accessibility
+* change the theme/contrast of the base text (will need to redo images if so)
